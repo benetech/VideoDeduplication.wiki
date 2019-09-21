@@ -1,6 +1,6 @@
 # Install and Configure Docker for Windows 
 
-**Video Guide:**  https://youtu.be/L2JRxDHizX4
+## **Video Guide:**  https://youtu.be/L2JRxDHizX4
 
 1. Review the information and download installer: https://docs.docker.com/docker-for-windows/install/
 
@@ -18,7 +18,7 @@ Once the above has been completed. Open a command prompt window and type the ‘
 
 # Preparing and Running Deduplication Program
 
-**Video Guide:** https://youtu.be/dUC3BGpGf7c
+## **Video Guide:** https://youtu.be/dUC3BGpGf7c
 
 ## Setting up your videos to be processed
 All of the below can be customized within the script, but these are the defaults that will help make the process as easy as possible.
