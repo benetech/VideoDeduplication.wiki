@@ -63,7 +63,7 @@ At this point there will be some initialization output, followed by a progress b
 
 Once that process is completed, you will be returned to the prompt. You can then run:
 
-`python generate_matches.py'
+`python generate_matches.py`
 
 This will generate a CSV report in the 'datadrive' directory listing pairs of video filenames that match, as well as a calculated 'distance' between those videos.
 
