@@ -43,7 +43,7 @@ Explanation:
 | `-v c:/datadrive:/datadrive` | Allow my C:/datadrive folder to be seen by the container as /datadrive |
 | `johnhbenetech/videodeduplication` | The name of the prebuilt image to use |
 
-After running this command, Docker will display several progress bars as it starts to download the image from the cloud. After completing the download, the container will boot and you should see something similar to the following:
+After running this command, Docker will display several progress bars as it starts to download the image from the cloud. On the first run, Windows may ask you for permission to allow access to your C:/ drive - you should allow this in order for the videos to be visible to the container. After completing the download, the container will boot and you should see something similar to the following:
 
 ![tensorflow terminal](https://github.com/johnhbenetech/img/blob/master/tf.png?raw=true)
 
