@@ -3,6 +3,7 @@
 **Video Guide:**  https://youtu.be/L2JRxDHizX4
 
 1. Review the information and download installer: https://docs.docker.com/docker-for-windows/install/
+
 2. During installation all of the default options are fine. 
 
     DO NOT check the option to ‘use windows containers instead’
@@ -56,4 +57,18 @@ The (base) in front of your prompt should change to (winnow) if everything is do
 
 `python extract_features.py`
 
-At this point there will be some initialization output, followed by a progress bar. Since this is only using the CPU, you can expect the processing to take 30-60s per video. 
+At this point there will be some initialization output, followed by a progress bar. Since this is only using the CPU, you can expect the processing to take 30-60s per video. Output is as follows:
+
+![](https://github.com/johnhbenetech/img/blob/master/tf2.png?raw=true)
+
+Once that process is completed, you will be returned to the prompt. You can then run:
+
+`python generate_matches.py'
+
+This will generate a CSV report in the 'datadrive' directory listing pairs of video filenames that match, as well as a calculated 'distance' between those videos.
+
+* Any two videos with distance below 0.3 are likely duplicates
+* Above 0.3, there's a good chance of finding related videos up to 0.54.
+* From 0.55 to 0.65, there is a lower chance of finding related videos
+* Above 0.65 related videos are sporadic
+
