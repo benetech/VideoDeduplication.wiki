@@ -1,10 +1,14 @@
 The following installation is our recommended and most tested method. It has been tested on Ubuntu v16 and v18 with both GPU and CPU-only configurations.
 
+
+
 # Installing Anaconda
 
 In order to install both the Python programming environment and necessary package management software - install the **Anaconda Python 3.7** software following the instructions here: https://www.anaconda.com/distribution/
 
 Find additional Anaconda documentation here: https://docs.anaconda.com/anaconda/install/linux/
+
+
 
 
 # Downloading latest source code
@@ -16,11 +20,15 @@ Once installed, navigate to the directory you wish to work within and run the fo
 `git clone https://github.com/benetech/VideoDeduplication.git`
 
 
+
+
 # GPU Only - Use proprietary NVIDIA driver
 
 By default, most linux distros use an open source version of GPU drivers. The optimizations required for machine learning require use of the proprietary NVIDIA drivers (please note, the core TensorFlow library we use only supports NVIDIA GPUs).
 
 You can change the driver used on Ubuntu using the 'Additional Drivers' tab in the 'Software & Updates' utility. Detailed instructions here: https://www.cyberciti.biz/faq/ubuntu-linux-install-nvidia-driver-latest-proprietary-driver/
+
+
 
 
 # Downloading required packages
@@ -34,6 +42,20 @@ Now that our environment is set up, we will install the required packages for ou
 ## CPU-only Version
 
 `conda env create -f environment-lean.yaml`
+
+
+
+# Organizing your Videos
+
+All of the below can be customized within the script, but these are the defaults that will help make the process as easy as possible.
+
+1. On your root directory create a folder called ‘datadrive’
+2. Within datadrive create a subfolder called ‘test_dataset’
+3. Populate the videos you wish to analyze into ‘test_dataset’
+
+The minimum number of videos for a single run is 20. For your first test I recommend around 50 videos. If you wish to override these defaults, they can be changed in the 'config.yaml' file in the 'VideoDeduplication' directory.
+
+
 
 # Running the Scripts
 
