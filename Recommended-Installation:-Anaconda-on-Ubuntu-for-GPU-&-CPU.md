@@ -55,7 +55,7 @@ All of the below can be customized within the script, but these are the defaults
 
 The minimum number of videos for a single run is 20. For your first test I recommend around 50 videos. If you wish to override these defaults, they can be changed in the 'config.yaml' file in the 'VideoDeduplication' directory.
 
-
+If you wish to use a different location for storage, defaults can be overwritten in the config.yaml file in the VideoDeduplication directory.
 
 # Running the Scripts
 
