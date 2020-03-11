@@ -22,7 +22,10 @@ In our experiments ~10 images per template seems to be a good compromise. Anothe
 
 A demo notebook for analysis is available at 'VideoDeduplication/Template Matching Demo.ipynb'
 
-You can launch a jupyter instance by running:
+If you have not installed jupyter you can run:
+`conda install jupyter`
+
+You can then launch a jupyter instance by running:
 
 `jupyter notebook`
 
