@@ -62,7 +62,8 @@ If you wish to use a different location for storage, defaults can be overwritten
 Before beginning we must first activate the correct python environment, this is accomplished by running:
 
 `conda activate winnow`
-or
+
+or for GPU:
 `conda activate winnow-gpu`
 
 The (base) in front of your prompt should change to (winnow) if everything is done correctly. Once that is activated, from within the 'VideoDeduplication' directory you should run:
@@ -82,6 +83,7 @@ This will generate a CSV report in the 'datadrive' directory listing pairs of vi
 * Above 0.3, there's a good chance of finding related videos up to 0.54.
 * From 0.55 to 0.65, there is a lower chance of finding related videos
 * Above 0.65 related videos are sporadic
+
 
 
 
