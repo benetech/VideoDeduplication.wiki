@@ -62,6 +62,8 @@ The minimum number of videos for a single run is 20. For your first test I recom
 Before beginning we must first activate the correct python environment, this is accomplished by running:
 
 `conda activate winnow`
+or
+`conda activate winnow-gpu`
 
 The (base) in front of your prompt should change to (winnow) if everything is done correctly. Once that is activated, from within the 'VideoDeduplication' directory you should run:
 
