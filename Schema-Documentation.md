@@ -1,0 +1,1 @@
+Schema documentation can be found [here](https://app.swaggerhub.com/apis/fsbatista/video-deduplication/0.1)
