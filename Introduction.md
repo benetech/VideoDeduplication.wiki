@@ -14,7 +14,7 @@ In an effort to support the efforts of human rights and war crimes investigators
 
 The benefits of the JusticeAI platform and tools are numerous. They include: 
 
-* Automatic clustering of media according to duplicate, near duplicate, and related content with 99% recall and precision rates and processing times as fast as 2-3 seconds per video.
+* Automatic clustering of media according to duplicate, near duplicate, and related content.
 * Ability to utilize processing results to sort, identify, and triage media for review.
 * Ability to compare fingerprints across data siloes (within an organization or network of organizations) to determine which media is in common, thereby facilitating coordination and avoiding duplicative efforts. 
 * Ability to access the web application through a secure account in the cloud or by installing on your local server. 
