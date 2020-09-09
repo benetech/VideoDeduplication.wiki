@@ -2,11 +2,15 @@
 
 The core competency of the JusticeAI platform is fingerprint generation.  A fingerprint is a unique signature of between 300-500 alphanumeric characters that represents the content of a piece of media. With the fingerprints, we are able to perform several functionalities, including matching, scene detection, and object detection.  Our method for fingerprint generation is described in five steps below: 
 
+![image](https://user-images.githubusercontent.com/48732374/92638515-6029c880-f2a8-11ea-8680-42999e7b6ea3.png)
+
 Step 1: Each video is sampled at 1 frame per second.
 
 Step 2: Each frame goes through a Feature Extraction model (which is simply a pre-trained Neural Network) that generates embeddings for each frame. Think of these embeddings as a list of numbers that describe each frame in a near-unique way. They are sensitive both to the visual content (color, lighting...) and the semantic content (presence of certain objects, scenario...). A 60-second video, for example, will generate embeddings for each second of video, thus returning 60 embeddings (one for each sampled frame).
 
 Step 3: We aggregate these frame-level representations into a single embedding. In order to do this, we simply take the largest value of each embedding column (following the example above, each column would have 60 rows, and we would simply take the maximum value for each column). The resulting value can be thought of like a video level embedding (one list of numbers for each video). 
+
+![image](https://user-images.githubusercontent.com/48732374/92638643-949d8480-f2a8-11ea-92f7-17b8372c2bd4.png)
 
 Step 4: Although the video-level embedding could be used as a fingerprint, it would not be precise enough to differentiate videos that are very similar, but are not the same. Thus, we use another Neural Network model trained with the single purpose of distinguishing similar videos (Siamese Network trained with triplet loss). This final model is set to maximize the distances (our definition of distance is the cosine distance which is one way to measure the distance between two lists of numbers) between fingerprints and not simply classify a video. As a result, similar videos are drawn together and different videos are pulled further and further away from each other.
 
@@ -17,6 +21,8 @@ Step 5: The output of the final model yields the fingerprints that we use to pow
 A "match" occurs when the distance between two videos is low enough for them to be considered the same. Our definition of identical videos follows the standard definition of “Near-Duplicate” which is videos that are “identical or close to exact duplicate of each other, but different in terms of file format, encoding parameters, photometric variations (color, lighting changes), editing operations (caption, logo and border insertion), different lengths, and other modification (Wu et al.)"
 
 The distance is measured by a decimal number ranging from 0 to 0.7. The closer two videos are to 0, the more likely they are to be an exact or near duplicate. Videos nearing 0.7 distance are less likely to be a match but may share obscure similarities that could be relevant to a human analyst. 
+
+![image](https://user-images.githubusercontent.com/48732374/92638657-99facf00-f2a8-11ea-88bd-95fdd536b2ba.png)
 
 # Scene Detection and Matching
 
