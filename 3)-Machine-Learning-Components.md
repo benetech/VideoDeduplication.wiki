@@ -1,4 +1,4 @@
-## Fingerprint Generation
+# Fingerprint Generation
 
 The core competency of the JusticeAI platform is fingerprint generation.  A fingerprint is a unique signature of between 300-500 alphanumeric characters that represents the content of a piece of media. With the fingerprints, we are able to perform several functionalities, including matching, scene detection, and object detection.  Our method for fingerprint generation is described in five steps below: 
 
@@ -12,28 +12,29 @@ Step 4: Although the video-level embedding could be used as a fingerprint, it wo
 
 Step 5: The output of the final model yields the fingerprints that we use to power our video deduplication engine and template matching feature.
 
-## Fingerprint Matching
+# Fingerprint Matching
 
 A "match" occurs when the distance between two videos is low enough for them to be considered the same. Our definition of identical videos follows the standard definition of “Near-Duplicate” which is videos that are “identical or close to exact duplicate of each other, but different in terms of file format, encoding parameters, photometric variations (color, lighting changes), editing operations (caption, logo and border insertion), different lengths, and other modification (Wu et al.)"
 
 The distance is measured by a decimal number ranging from 0 to 0.7. The closer two videos are to 0, the more likely they are to be an exact or near duplicate. Videos nearing 0.7 distance are less likely to be a match but may share obscure similarities that could be relevant to a human analyst. 
 
-## Scene Detection and Matching
+# Scene Detection and Matching
 
 Scene detection as a Computer Science / Computer Vision problem detects scenes created as a result of the editing process. Our scene detection pipeline works by using standard techniques to detect video cuts. Standard techniques for scene detection keep track of frame-by-frame statistics and use them to establish start and end markers for each scene. Imagine, for example, that we keep track of the level of brightness in a scene (from 0 to 100). A sudden change of brightness from 0 to 80 might indicate that either a video cut from black to actual visual content or a subject moved from a dark environment to a bright one. We use brightness here just as one example. 
 
 Please note that its usage on standard amateur videos (i.e., videos that have not been professionally edited) may yield mixed results as scene detection is usually at its best when it is detecting scenes on professionally edited content (e.g. cutaways and jump-cuts that produce anomalies in the statistics we track). This does not mean it will not work for "amateur" videos, only that results could be noisier and less intuitive.
+
 We use the extracted features (step 2 - Fingerprint Generation) to generate a time series of the "visual differences" of each video. Spikes on this "time-series" of visual differences determine the start and end of scenes.
 
 We then generate a fingerprint for each scene. Using scene-level fingerprints, users can perform scene-by-scene matching across a video collection, potentially increasing accuracy in matches in video collections that have a high rate of edited content.
 
-## Template/Object Recognition
+# Template/Object Recognition
 
 Our testing demonstrates that by creating a sample template for objects, such as fire and smoke, we can return frames that contain the same visual content. Thus, by creating a template, users can perform simple object recognition using frame-level fingerprints without necessitating reprocessing of video files.  
 
 A template here can be thought of as a set of images that are processed by our pipeline just as a set of frames. A fingerprint is generated for each template, which is then used to query our database of fingerprints for matches. Your object template will not necessarily be able to identify specific objects in frames, but can identify general objects (e.g. it is more likely to accurately identify helicopters than it is to identify Mil Mi-17 helicopters specifically; it can identify that a human appears in a frame but not a specific individual). 
 
-We also created a tool that allows operators to validate and annotate the results of a given template matching run. You can experiment with our Template Matching feature using the frame-level representations output by the processing script.This feature works as follows:
+We also created a tool that allows operators to validate and annotate the results of a given template matching run. You can experiment with our Template Matching feature using the frame-level representations output by the processing script. This feature works as follows:
 
 > Create a directory where you will create your 'templates'
 > For each template you wish to create, make a subdirectory named with the object name
