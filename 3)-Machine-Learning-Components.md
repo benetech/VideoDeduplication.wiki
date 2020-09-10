@@ -44,9 +44,9 @@ A template here can be thought of as a set of images that are processed by our p
 
 We also created a tool that allows operators to validate and annotate the results of a given template matching run. You can experiment with our Template Matching feature using the frame-level representations output by the processing script. This feature works as follows:
 
-> Create a directory where you will create your 'templates'
-> For each template you wish to create, make a subdirectory named with the object name
-> Add representative images of the object to each template directory.
+> * Create a directory where you will create your 'templates'
+> * For each template you wish to create, make a subdirectory named with the object name
+> * Add representative images of the object to each template directory
 > ### Advice for Images
 > It's best to use images that you believe will look similar to those found in your videos. For example, if you were looking for the presence of a particular flag - it's likely that flag would appear on a real-world background (buildings, hanging on a pole, hanging on a wall, etc). In this case, using a very clean, vector version of the flag on a white background wouldn't be a 'representative' image and would be a bad image to include.
 
