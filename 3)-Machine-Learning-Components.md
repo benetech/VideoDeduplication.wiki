@@ -30,9 +30,11 @@ Scene detection as a Computer Science / Computer Vision problem detects scenes c
 
 Please note that its usage on standard amateur videos (i.e., videos that have not been professionally edited) may yield mixed results as scene detection is usually at its best when it is detecting scenes on professionally edited content (e.g. cutaways and jump-cuts that produce anomalies in the statistics we track). This does not mean it will not work for "amateur" videos, only that results could be noisier and less intuitive.
 
-We use the extracted features (step 2 - Fingerprint Generation) to generate a time series of the "visual differences" of each video. Spikes on this "time-series" of visual differences determine the start and end of scenes.
+We use the extracted features (step 2 - Fingerprint Generation) to generate a time series of the "visual differences" of each video. Spikes on this "time-series" of visual differences determine the start and end of scenes. The Scene Detection feature tells the processing script to identify videos that may contain multiple scenes, split those videos into individual scenes, and then fingerprint each scene individually. Subsequently, the matching analysis scripts will evaluate these scenes as independent entities. Using scene-level fingerprints, you can perform scene-by-scene matching across a video collection, potentially increasing accuracy in matches in video collections that have a high rate of edited content.
 
-We then generate a fingerprint for each scene. Using scene-level fingerprints, users can perform scene-by-scene matching across a video collection, potentially increasing accuracy in matches in video collections that have a high rate of edited content.
+**NOTE:** Scene detection runs by default. If you wish to turn it off, it is controlled by the 'detect_scenes' setting in the config.yaml file. For more advanced interaction, you may explore the jupyter notebook called 'Scene Detection Demo.ipynb' located in the 'VideoDeduplication/notebooks' directory. You can launch a Jupyter environment by running:
+
+`jupyter notebook`
 
 # Template/Object Recognition
 
