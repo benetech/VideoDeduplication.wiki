@@ -25,16 +25,19 @@ Assuming docker has been installed run the following command and install the NVI
 ## Install docker-compose
 
 Run:
-
-`sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
 
 then modify permissions:
-
-`sudo chmod +x /usr/local/bin/docker-compose`
+```
+sudo chmod +x /usr/local/bin/docker-compose
+```
 
 ## Fetch Codebase
-
-`git clone https://github.com/benetech/VideoDeduplication.git`
+```
+git clone https://github.com/benetech/VideoDeduplication.git
+```
 
 
 ***
@@ -78,9 +81,9 @@ Once the docker-compose is running, you will be able to access the following:
 3. [pgAdmin](https://www.pgadmin.org/) on http://localhost:16543
 
 You can check your running instances using this command:
-
-`sudo docker ps`
-
+```
+sudo docker ps
+```
 Take note of the following names:
 
 1. Deduplication App -> `videodeduplication_dedup-app_1`
@@ -108,17 +111,17 @@ If you don't want to build Docker images locally you can use prebuilt-images hos
 If you use `make run` command you can set `BENETECH_PREBUILT=YES` in the `.env` file.
 
 If you use `docker-compose` explicitly you can run:
-
-`sudo docker-compose -f docker-compose.yml -f docker-compose/prebuilt.yml up -d`
-
+```
+sudo docker-compose -f docker-compose.yml -f docker-compose/prebuilt.yml up -d
+```
 To pull images run:
-
-`docker pull johnhbenetech/videodeduplication:gpu`
-
+```
+docker pull johnhbenetech/videodeduplication:gpu
+```
 ## Build Images Manually
 
 You can build and run containers manually:
-
-`sudo docker build -f docker/Dockerfile.dedup-gpu -t benetech-dedup:gpu .`
-
-`sudo docker build -f docker/Dockerfile.server -t benetech-server .`
+```
+sudo docker build -f docker/Dockerfile.dedup-gpu -t benetech-dedup:gpu .
+sudo docker build -f docker/Dockerfile.server -t benetech-server .
+```
