@@ -1,20 +1,20 @@
 Welcome to the JusticeAI (VideoDeduplication) wiki! The wiki contains documentation for the project. 
 
-### [01. Introduction](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9)
+### [01. Introduction / المقدمة](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9)
 
-> [What It Is](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#what-it-is--%D9%85%D8%A7-%D9%87%D9%8A)
+> [What it is / ما هي](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#what-it-is--%D9%85%D8%A7-%D9%87%D9%8A)
 
-> [Background](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#background--%D8%AE%D9%84%D9%81%D9%8A%D8%A9)
+> [Background / خلفية](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#background--%D8%AE%D9%84%D9%81%D9%8A%D8%A9)
 
-> [Potential Benefits](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#potential-benefits--%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9)
+> [Potential Benefits / الفوائد المحتملة](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#potential-benefits--%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9)
 
-> [Functions Not Included in JusticeAI](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#functions-not-included-in-justiceai--%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B5%D8%A9)
+> [Functions Not Included in JusticeAI / الوظائف غير المدرجة في منصة](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#functions-not-included-in-justiceai--%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B5%D8%A9)
 
-> [Target Users](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#target-users--%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%8A%D9%86)
+> [Target Users / المستخدمين المستهدفين](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#target-users--%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%8A%D9%86)
 
-> [Licensing](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#licensing--%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5)
+> [Licensing / الترخيص](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#licensing--%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5)
 
-> [Acknowledgment](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#acknowledgement--%D8%B4%D9%83%D8%B1-%D9%88%D8%B9%D8%B1%D9%81%D8%A7%D9%86)
+> [Acknowledgement / شكر وعرفان](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#acknowledgement--%D8%B4%D9%83%D8%B1-%D9%88%D8%B9%D8%B1%D9%81%D8%A7%D9%86)
 
 ### [02. Technology Stack](https://github.com/benetech/VideoDeduplication/wiki/02.-Technology-Stack)
 
