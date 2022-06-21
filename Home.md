@@ -1,5 +1,7 @@
 Welcome to the JusticeAI (VideoDeduplication) wiki! The wiki contains documentation for the project. 
 
+You can also find an e-learning module about the project here: https://benetech.github.io/VideoDeduplication/
+
 ### [01. Introduction / المقدمة](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9)
 
 > [What it is / ما هي](https://github.com/benetech/VideoDeduplication/wiki/01.-Introduction---%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9#what-it-is--%D9%85%D8%A7-%D9%87%D9%8A)
